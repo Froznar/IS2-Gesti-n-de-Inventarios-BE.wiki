@@ -21,7 +21,7 @@ Para poder correr correctamente el proyecto, se siguen estos pasos:
 6.2.2 /user_ventas/v1/all  
 **6.3 Para usuario que registra productos:**  
 6.3.1 /user_product_register/v1/user_product_register/{id}  
-6.3.2 /user_product_register/v1/account/{account}  
+6.3.2 /user_product_register/v1/user_product_register/account/{account}  
 6.3.3 /user_product_register/v1/all  
 **6.4 Para el usuario administrador:**  
 6.4.1 /user_administrator/v1/user_administrator/{id}  
